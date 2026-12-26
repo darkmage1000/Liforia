@@ -2,46 +2,83 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Liforia | Download for Android and Windows</title>
-<meta name="description" content="Liforia is a cozy life simulation game in early development. Download the latest build for Android or Windows.">
-<meta name="theme-color" content="#a6dbf7">
-<link rel="icon" href="icon.png">
-<style>
-  body{margin:0;font-family:system-ui,Segoe UI,Roboto,sans-serif;color:#3d3057;background:linear-gradient(#a6dbf7,#fff6e8 420px);line-height:1.55}
-  main{max-width:720px;margin:0 auto;padding:32px 18px 60px;text-align:center}
-  h1{font-size:clamp(52px,14vw,92px);margin:8px 0 0;letter-spacing:-2px}
-  .tag{margin:0 0 22px;color:#675c85;font-size:19px}
-  img{width:100%;border-radius:22px;box-shadow:0 12px 30px #3d305726;display:block}
-  .get{display:block;margin:22px auto 8px;max-width:420px;padding:18px;border-radius:18px;background:#73c2b5;color:#1f1838;font-weight:700;font-size:22px;text-decoration:none}
-  .get.pc{background:#ffd16b;font-size:19px;padding:14px}
-  small{color:#675c85}
-  section{background:#fff;border-radius:22px;padding:8px 24px 14px;margin-top:30px;text-align:left}
-  li{margin:8px 0}
-  a{color:#4a3f9a}
-</style>
+<title>Liforia | Free playtest for Android and Windows</title>
+<meta name="description" content="Liforia is a cozy life simulation game in early development. Build a home, look after your household and fill their days. Download the free playtest for Android or Windows.">
+<meta name="theme-color" content="#2b2040">
+<meta property="og:title" content="Liforia"><meta property="og:description" content="Build a home, look after your household and fill their days. Free playtest for Android and Windows.">
+<meta property="og:image" content="https://darkmage1000.github.io/Liforia/shots/hero.jpg"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png"><link rel="stylesheet" href="home.css"><script src="home.js" defer></script>
 </head>
 <body>
+<header><div class="bar">
+  <a class="brand" href="#home"><img src="icon.png" width="40" height="40" alt="">Liforia</a>
+  <nav aria-label="Main"><a href="#android">Android</a><a href="#life">Things to do</a><a href="#new">What's new</a><a href="#faq">FAQ</a></nav>
+  <a class="cta slim" href="#android">Play free</a>
+</div></header>
 <main>
-  <img src="icon.png" alt="" style="width:140px;margin:0 auto;box-shadow:none;background:none">
-  <h1>Liforia</h1>
-  <p class="tag">A little life, lived your way. Early playtest.</p>
-  <img src="home.jpg" alt="Two characters standing in their home, with a kitchen, sofa and two beds.">
-  <a class="get" href="https://github.com/darkmage1000/Liforia/releases/latest/download/Liforia.apk">Download for Android</a>
-  <small>64-bit Android phones. Play in landscape.</small>
-  <a class="get pc" href="https://github.com/darkmage1000/Liforia/releases/latest/download/Liforia-Windows.zip">Download for Windows</a>
-  <small>Unzip the whole folder, then open Liforia.exe.</small>
+<section id="home" class="hero">
+  <img class="scene" src="shots/hero.jpg" alt="A furnished home seen from above, with a garden and neighbours around it.">
+  <div class="wrap">
+    <a class="live" href="https://github.com/darkmage1000/Liforia/releases/latest"><i></i>Playtest live <b data-version>latest build</b></a>
+    <h1>Liforia</h1>
+    <p class="lead">Build a home, look after your household and decide how they spend their days.</p>
+    <div class="actions">
+      <a class="cta" href="https://github.com/darkmage1000/Liforia/releases/latest/download/Liforia.apk">Download for Android</a>
+      <a class="cta outline" href="https://github.com/darkmage1000/Liforia/releases/latest/download/Liforia-Windows.zip">Download for PC</a>
+    </div>
+    <div class="facts"><span>Single player</span><span>Free playtest</span><span>Updates inside the game</span></div>
+  </div>
+</section>
 
-  <section>
-    <h2>Install on your phone</h2>
-    <ol>
-      <li>Tap <b>Download for Android</b> on the phone.</li>
-      <li>Open the downloaded <b>Liforia.apk</b>.</li>
-      <li>If Android asks, allow installs from your browser, then tap <b>Install</b>.</li>
+<section id="android" class="wrap section split">
+  <div>
+    <p class="label">Android playtest</p>
+    <h2>Your household, in your pocket</h2>
+    <p>Drag to look around, pinch to zoom, and tap anything in the home to see what your people can do with it.</p>
+    <a class="cta" href="https://github.com/darkmage1000/Liforia/releases/latest/download/Liforia.apk">Download the APK</a>
+    <small>64-bit Android phones<span data-apk-size></span>. Play in landscape.</small>
+    <ol class="steps">
+      <li>Tap the button on your phone and open <b>Liforia.apk</b>.</li>
+      <li>If Android asks, allow installs from your browser.</li>
+      <li>Tap <b>Install</b>. Later updates come through the game itself.</li>
     </ol>
-    <h2>Updates</h2>
-    <p>Open the game and tap <b>Check for updates</b> on the title screen. The first time, Android asks you to allow installs from Liforia. Your saved household stays.</p>
-    <p><a href="https://github.com/darkmage1000/Liforia/releases">What changed in each version</a></p>
-  </section>
+  </div>
+  <figure class="gallery">
+    <a id="shot" href="shots/day.jpg"><img src="shots/day.jpg" width="2340" height="1080" alt="The home by day."></a>
+    <div class="picker" role="group" aria-label="Screenshots">
+      <button aria-pressed="true" data-shot="day" data-alt="The home by day.">Day</button>
+      <button aria-pressed="false" data-shot="evening" data-alt="The home in the evening, lit by lamps and a campfire.">Evening</button>
+      <button aria-pressed="false" data-shot="build" data-alt="Build mode, with furniture to choose from.">Build</button>
+      <button aria-pressed="false" data-shot="outings" data-alt="A list of places to visit in town.">Outings</button>
+    </div>
+  </figure>
+</section>
+
+<section id="life" class="dark"><div class="wrap section">
+  <p class="label">Things to do</p><h2>Fill their days</h2>
+  <div class="cards">
+    <article><h3>Make a home</h3><p>Raise walls, lay floors and furnish every room, from a first cheap bed to a hot tub and a telescope.</p></article>
+    <article><h3>Pick up hobbies</h3><p>Paint, play the piano, garden, cook, stargaze or bounce on the trampoline until dinner is late.</p></article>
+    <article><h3>Go out</h3><p>Stroll in the park, spend a day at the beach, browse the night market or crash a house party.</p></article>
+    <article><h3>Get to know people</h3><p>Chat, joke, argue and make up. Friendships and romances grow out of what you choose to say.</p></article>
+    <article><h3>Earn a living</h3><p>Check the mailbox for a job, or try to make a hobby pay the bills.</p></article>
+    <article><h3>Chase wishes</h3><p>Everyone wants something. Grant their wishes for sparks and keep track of it all in the journal.</p></article>
+  </div>
+</div></section>
+
+<section id="new" class="wrap section">
+  <p class="label">What's new</p><h2 data-release>Latest update</h2>
+  <div class="notes" data-notes><p>Read the notes for each version on the releases page.</p></div>
+  <a class="link" href="https://github.com/darkmage1000/Liforia/releases">All versions</a>
+</section>
+
+<section id="faq" class="dark"><div class="wrap section">
+  <h2>Before you move in</h2>
+  <details open><summary>How do I update the game?</summary><p>Tap <b>Check for updates</b> on the title screen. The first time, Android asks you to allow installs from Liforia. Your household stays.</p></details>
+  <details><summary>How do I start on Windows?</summary><p>Download the ZIP, extract the whole folder and open <b>Liforia.exe</b>. Windows may warn about an unknown publisher, because the playtest isn't signed.</p></details>
+  <details><summary>Will I lose my save?</summary><p>Not by updating. Uninstalling the game on Android does delete it, so update over the installed game instead.</p></details>
+  <details><summary>Can I design my own characters?</summary><p>Not yet. A full character creator is planned.</p></details>
+</div></section>
 </main>
-</body>
-</html>
+<footer><div class="wrap"><a class="brand" href="#home"><img src="icon.png" width="32" height="32" alt="">Liforia</a><span>Public playtest <b data-version></b></span><a class="link" href="#home">Back to top</a></div></footer>
+</body></html>
